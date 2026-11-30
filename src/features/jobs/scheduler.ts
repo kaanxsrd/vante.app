@@ -16,7 +16,7 @@ jobs.schedule('maintenance.retention', { every: '6h' }, () => runRetention());
 
 /** Runs due jobs and schedules for up to `budgetMs`. Returns how many it started. */
 export async function runBackgroundTick(options?: { budgetMs?: number }): Promise<number> {
-  const summary = await jobs.runOnce({ budgetMs: options?.budgetMs ?? 8_000 });
+  const summary = await jobs.runOnce({ budget: `${options?.budgetMs ?? 8_000}ms` });
   return summary.claimed;
 }
 
