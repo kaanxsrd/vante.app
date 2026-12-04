@@ -78,6 +78,13 @@
       "when": 1795599992772,
       "tag": "0010_groundwork_jobs_claims",
       "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796375914253,
+      "tag": "0011_groundwork_jobs_progress",
+      "breakpoints": true
     }
   ]
 }
